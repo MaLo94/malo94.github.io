@@ -13,14 +13,22 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: MM
-email:
+locale: "en-US"
+title: "Mahdi Lotfi"
+title_separator: "-"
+subtitle: "Backend Engineering | AI Systems | Research"
+name: "Mahdi Lotfi"
+email: "mahdi.lotfi7294@gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Personal website of Mahdi Lotfi, Senior Backend and AI Systems Engineer.
+  Exploring scalable backend architectures, AI systems, semantic search,
+  and research in intelligent information retrieval.
 twitter_username: username
 github_username: username
+url: "https://malo94.github.io"
+baseurl: ""
+
+repository: "malo94/malo94.github.io"
 minimal_mistakes_skin: default
 search: true
 
@@ -34,6 +42,7 @@ paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 include:
+  - .htaccess
   - _pages
 
 # Exclude from processing.
@@ -58,22 +67,32 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "First Lastname"
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  name   : "Mahdi Lotfi"
+  avatar : "/assets/images/profile.jpg"
+  bio    : "Senior Backend & AI Systems Engineer exploring intelligent systems and scalable software architectures."
+  location: "Right Now in Tehran, Iran"
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://www.linkedin.com/in/mahdi-lotfi72/"
+    - label: "ResearchGate"
+      icon: "fab fa-brands fa-researchgate"
+      url: "https://www.researchgate.net/profile/Mahdi-Bidhendi-2"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://github.com/malo94"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:mahdi.lotfi7294@gmail.com"
+    # - label: "Website"
+    #   icon: "fas fa-fw fa-link"
+    #   url: "https://"
+    # - label: "Twitter"
+    #   icon: "fab fa-fw fa-twitter-square"
+    #   url: "https://twitter.com/"
+    # - label: "Instagram"
+    #   icon: "fab fa-fw fa-instagram"
+    #   url: "https://instagram.com/"
 
 footer:
   links:
