@@ -70,7 +70,7 @@ author:
   name   : "Mahdi Lotfi"
   avatar : "/assets/images/profile.png"
   bio    : "Senior Backend & AI Systems Engineer exploring intelligent systems and scalable software architectures."
-  location: "Right Now in Tehran, Iran"
+  location: ""
   links:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
